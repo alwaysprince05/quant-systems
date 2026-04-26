@@ -1,6 +1,6 @@
 
 
-## Dev/Creator = tubakhxn
+## Dev/Creator = Prince Maurya
 
 ---
 
