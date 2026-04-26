@@ -1,115 +1,48 @@
+# Quant Systems Dashboard
 
+A premium, interactive web dashboard for visualizing and analyzing quantitative trading systems. This project transforms standalone Python modeling scripts into a unified "Fintech" web application with real-time interactivity.
 
-## Dev/Creator = Prince Maurya
+## Features
 
----
+- **Interactive 3D Risk Surface**: Rotate and explore multi-asset risk matrices in real-time.
+- **Market Flow (Execution Tape)**: Track trade execution with details on size, price, side, and market impact.
+- **Market Impact Analysis**: Real-time scatter plots with smooth regression curves.
+- **Signal Decay Analyzer**: Predictive visualizations of alpha decay across multiple horizons.
+- **Configuration Controls**: Interactive sliders to adjust alpha decay rates and market noise levels.
+- **Premium UI**: Dark mode with glassmorphism, neon accents, and a "Bloomberg Terminal" feel.
 
-## Overview
+## Technology Stack
 
-This repository contains three quantitative trading and analysis systems focused on clean, research-style visualizations using Python and matplotlib. Each project explores a different market concept through structured data and visual analysis.
+- React 19
+- Vite
+- Three.js / React Three Fiber / React Three Drei (3D Visualizations)
+- Recharts (2D Data Visualizations)
+- Lucide React (Icons)
+- Framer Motion (Animations)
 
----
+## Getting Started
 
-## 1. Market Impact vs Distance Curve System
-
-### What is this project?
-
-This system analyzes how trading impact or related metrics change with distance. It uses scatter plots with smooth regression curves to reveal underlying patterns.
-
-### How to Fork and Run
-
-1. Fork the repository on GitHub
-2. Clone your fork:
-
+1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Market-Impact-Curve-System.git
-   cd Market-Impact-Curve-System
-   ```
-3. Install dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Run the project:
-
-   ```bash
-   python main.py
+   git clone https://github.com/alwaysprince05/quant-systems.git
+   cd quant-systems/dashboard
    ```
 
-### Relevant Wikipedia Links
-
-* https://en.wikipedia.org/wiki/Regression_analysis
-* https://en.wikipedia.org/wiki/Scatter_plot
-* https://en.wikipedia.org/wiki/Market_impact
-
----
-
-## 2. Multi-Asset Emissions / Risk Surface Dashboard
-
-### What is this project?
-
-This system visualizes multi-asset data across time using 3D surfaces or bar plots. It helps analyze how risk or returns evolve across different assets and periods.
-
-### How to Fork and Run
-
-1. Fork the repository on GitHub
-2. Clone your fork:
-
+2. **Install dependencies:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Risk-Surface-3D-Dashboard.git
-   cd Risk-Surface-3D-Dashboard
-   ```
-3. Install dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Run the project:
-
-   ```bash
-   python main.py
+   npm install
    ```
 
-### Relevant Wikipedia Links
-
-* https://en.wikipedia.org/wiki/Surface_plot
-* https://en.wikipedia.org/wiki/Financial_risk
-* https://en.wikipedia.org/wiki/Data_visualization
-
----
-
-## 3. Signal Decay vs Performance Analyzer
-
-### What is this project?
-
-This system studies how trading signal strength decays over time and how it impacts returns. It visualizes the relationship using smooth surfaces or structured plots.
-
-### How to Fork and Run
-
-1. Fork the repository on GitHub
-2. Clone your fork:
-
+3. **Run the development server:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Signal-Decay-Performance-System.git
-   cd Signal-Decay-Performance-System
-   ```
-3. Install dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Run the project:
-
-   ```bash
-   python main.py
+   npm run dev
    ```
 
-### Relevant Wikipedia Links
+4. **Open your browser:**
+   Navigate to `http://localhost:5173/`
 
-* https://en.wikipedia.org/wiki/Signal_processing
-* https://en.wikipedia.org/wiki/Time_series
-* https://en.wikipedia.org/wiki/Regression_analysis
+## Original Python Systems
+The original Python visualization scripts (Market Impact, Risk Surface, Signal Decay) are still available in their respective directories in the root folder. They can be run independently using `matplotlib`.
 
----
-
-This collection is designed for research, visualization, and learning purposes. Each system can be extended with real market data and more advanced modeling techniques.
+## Contributor
+- alwaysprince05
